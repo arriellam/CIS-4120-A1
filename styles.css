@@ -1,0 +1,272 @@
+:root {
+    --penn-blue: #0a3a73;
+    --penn-red: #c8102e;
+    --ink: #1b1b1b;
+    --muted: #6b7280;
+    --bg: #f3f4f6;
+    --border: #d1d5db;
+}
+
+* {
+    box-sizing: border-box
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+    color: var(--ink);
+    background: var(--bg)
+}
+
+.phone {
+    width: 341px;
+    height: 665px;
+    margin: 20px auto;
+    background: #fff;
+    border-radius: 22px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, .15);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column
+}
+
+/* Top bar */
+.appbar {
+    background: var(--penn-blue);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px
+}
+
+.brand {
+    display: flex;
+    align-items: center
+}
+
+.brand-logo {
+    height: 36px;
+    width: auto
+}
+
+.welcome {
+    font-size: .95rem
+}
+
+.user {
+    font-weight: 700
+}
+
+/* Red header */
+.search-header {
+    background: var(--penn-red);
+    color: #fff;
+    padding: 10px
+}
+
+.search-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 6px
+}
+
+.title {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700
+}
+
+.more-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--penn-blue);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: .85rem;
+    cursor: pointer
+}
+
+.more-txt {
+    line-height: 1
+}
+
+/* Controls */
+.controls {
+    padding-top: 2px
+}
+
+.control {
+    margin-bottom: 8px
+}
+
+select {
+    width: 100%;
+    height: 34px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 0 8px;
+    font-size: .9rem;
+    background: #fff;
+    color: var(--ink)
+}
+
+.row {
+    display: flex;
+    gap: 6px
+}
+
+.row .grow {
+    flex: 1
+}
+
+.search-wrap {
+    position: relative
+}
+
+.search-wrap input {
+    width: 100%;
+    height: 34px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 0 36px 0 10px;
+    font-size: .9rem;
+    background: #fff
+}
+
+.inside-icon {
+    position: absolute;
+    right: 6px;
+    top: 4px;
+    height: 26px;
+    width: 26px;
+    border: none;
+    background: transparent;
+    color: #111;
+    display: grid;
+    place-items: center;
+    cursor: pointer
+}
+
+/* Filter button: white bg, funnel white with black outline */
+.square-btn {
+    height: 34px;
+    width: 34px;
+    border-radius: 7px;
+    display: grid;
+    place-items: center;
+    cursor: pointer
+}
+
+.filter-btn {
+    background: #fff;
+    border: 1px solid var(--border)
+}
+
+/* Checkbox */
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: .9rem;
+    color: #fff
+}
+
+.checkbox-row input {
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border: 1.6px solid #fff;
+    background: transparent;
+    border-radius: 3px;
+    position: relative;
+}
+
+.checkbox-row input:checked::after {
+    content: "";
+    position: absolute;
+    top: 1px;
+    left: 1px;
+    width: 10px;
+    height: 10px;
+    background: #fff;
+    border: 1px solid #fff;
+    border-radius: 2px;
+}
+
+/* Tabs */
+.tabs-detached {
+    background: #fff;
+    display: flex;
+    gap: 6px;
+    padding: 4px 10px;
+    border-top: 1px solid #e9edf3
+}
+
+.tab {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: #fff;
+    border: 1px solid #fff;
+    border-radius: 8px;
+    padding: 6px;
+    font-size: .85rem;
+    cursor: pointer;
+    color: #111
+}
+
+.tab-icon {
+    display: block
+}
+
+.tab-active {
+    background: #f3f4f6;
+    border-color: #fff
+}
+
+/* Content */
+.content {
+    background: #f3f4f6;
+    flex: 1;
+    padding: 10px
+}
+
+.empty-state {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 6px
+}
+
+.empty-state h2 {
+    margin: 2px 0 0;
+    font-size: .98rem
+}
+
+.empty-state p {
+    margin: 0;
+    color: var(--muted);
+    font-size: .88rem
+}
+
+.tiny-icon {
+    width: 10px;
+    height: 10px;
+    background: #2dd4bf;
+    border-radius: 2px
+}
