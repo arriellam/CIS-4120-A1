@@ -1,6 +1,6 @@
 # How to Run
 
-Open the html file in Google Chrome.
+Clone the repository and run the website using the "Go Live" option.
 
 # Attributions
 
